@@ -10,7 +10,7 @@ Description = "Speakers, sessions, ignites, meals"
 <div class="pretalx-widget">
         <div class="pretalx-widget-info-message">
             JavaScript is disabled in your browser. To access our schedule without JavaScript,
-            please <a target="_blank" href="https://talks.devopsdays.org/devopsdays-portland-2026/schedule/">click here</a>.
+            please <a target="_blank" href="https://talks.devopsdays.org/devopsdays-portland-2027/schedule/">click here</a>.
         </div>
     </div>
 </noscript>
