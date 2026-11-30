@@ -112,8 +112,20 @@ organizer_email: "geneva@devopsdays.org" # Put your organizer email address here
 # List all of your sponsors here along with what level of sponsorship they have.
 # Check data/sponsors/ to use sponsors already added by others.
 sponsors:
+  - id: techfirm
+    level: event
   - id: pictet-tech
     level: gold
+  - id: hikube
+    level: gold
+  - id: sokube
+    level: silver
+  - id: camptocamp
+    level: silver
+  - id: dbi-services
+    level: silver
+  - id: collaborationbetterstheworld
+    level: silver
 #  - id: samplesponsorname
 #    level: gold
 #  url: http://mysponsor.com/?campaign=me # Use this if you need to over-ride a sponsor URL.
