@@ -137,10 +137,10 @@ Para conhecer todos os detalhes das cotas e do evento, acesse o nosso media kit 
     </tr>
     <tr class="vix-price">
       <td><b>Contribuição</b></td>
+      <td>R$ 3.000</td>
       <td>R$ 5.000</td>
-      <td>R$ 7.000</td>
-      <td class="vix-gold">R$ 10.000</td>
-      <td>R$ 15.000</td>
+      <td class="vix-gold">R$ 7.000</td>
+      <td>R$ 10.000</td>
     </tr>
   </table>
 </div>
