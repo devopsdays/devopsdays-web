@@ -91,11 +91,6 @@ team_members: # Name is the only required field for team members.
     website: "http://somatorio.org"
     image: "marco-junior.jpeg"
 
-  - name: "Igor Bahia aka Igor"
-    employer: "Prosa Com Nath Souza"
-    linkedin: "https://www.linkedin.com/in/igor-bahia-31b7b06b/"
-    image: "igor-bahia.png"
-
   - name: "Wesley Araújo"
     linkedin: "https://br.linkedin.com/in/wesley-ara%C3%BAjo-87496a204"
     image: "wesley-araujo.jpeg"
@@ -119,11 +114,21 @@ team_members: # Name is the only required field for team members.
     github: "amagnosouza"
     employer: "RNP"
     image: "alexandre_souza.jpg"
-  
-  - name: "Iasmim Oliveira"
-    employer: "iFood"
-    linkedin: "https://www.linkedin.com/in/oliveiasmim"
-    github: "oliviasmim"
+
+  - name: "Suzane Castro"
+    image: "suzane-castro.jpg"
+
+  - name: "Davi Bispo"
+    image: "davi-bispo.jpg"
+
+  - name: "Bruno Mestres"
+    image: "bruno-mestres.jpg"
+
+  - name: "Cyro Matheus"
+    image: "cyro-matheus.jpg"
+
+  - name: "Brenda Santos"
+    image: "brenda-santos.jpg"
 
 organizer_email: "salvador@devopsdays.org" # Put your organizer email address here
 
