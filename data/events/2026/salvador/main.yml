@@ -56,8 +56,8 @@ nav_elements: # List of pages you want to show up in the navigation of your page
   - name: propose
  # - name: location
  # - name: registration
- # - name: program
- # - name: speakers
+  - name: program
+  - name: speakers
   - name: sponsor
   - name: contact
   - name: conduct
@@ -131,6 +131,98 @@ team_members: # Name is the only required field for team members.
     image: "brenda-santos.jpg"
 
 organizer_email: "salvador@devopsdays.org" # Put your organizer email address here
+
+program:
+  - title: "Credenciamento"
+    type: custom
+    date: 2026-12-05
+    start_time: "08:20"
+    end_time: "09:10"
+  - title: "Abertura do Evento"
+    type: custom
+    date: 2026-12-05
+    start_time: "09:10"
+    end_time: "09:25"
+  - title: "anna-luiza-cerqueira-dos-santos"
+    type: talk
+    date: 2026-12-05
+    start_time: "09:25"
+    end_time: "09:45"
+  - title: "adriana-silva"
+    type: talk
+    date: 2026-12-05
+    start_time: "09:45"
+    end_time: "10:05"
+  - title: "Coffee Break"
+    type: custom
+    date: 2026-12-05
+    start_time: "10:05"
+    end_time: "11:00"
+  - title: "aws-sbg-cimatec"
+    type: talk
+    date: 2026-12-05
+    start_time: "11:00"
+    end_time: "11:20"
+  - title: "rafael-levi-batista-costa"
+    type: talk
+    date: 2026-12-05
+    start_time: "11:20"
+    end_time: "11:40"
+  - title: "Almoço"
+    type: custom
+    date: 2026-12-05
+    start_time: "11:40"
+    end_time: "13:30"
+  - title: "Open Space"
+    type: open-space
+    date: 2026-12-05
+    start_time: "13:30"
+    end_time: "14:10"
+  - title: "priscila-araujo"
+    type: talk
+    date: 2026-12-05
+    start_time: "14:10"
+    end_time: "14:30"
+  - title: "manuel-pais"
+    type: talk
+    date: 2026-12-05
+    start_time: "14:30"
+    end_time: "15:05"
+  - title: "Coffee Break"
+    type: custom
+    date: 2026-12-05
+    start_time: "15:05"
+    end_time: "16:00"
+  - title: "thiago-rodrigues"
+    type: talk
+    date: 2026-12-05
+    start_time: "16:00"
+    end_time: "16:20"
+  - title: "lara-xavier"
+    type: talk
+    date: 2026-12-05
+    start_time: "16:20"
+    end_time: "16:40"
+  - title: "andre-brandao"
+    type: talk
+    date: 2026-12-05
+    start_time: "16:40"
+    end_time: "17:00"
+  - title: "ma-lourenco"
+    type: talk
+    date: 2026-12-05
+    start_time: "17:00"
+    end_time: "17:20"
+  - title: "jeferson-noronha"
+    type: talk
+    date: 2026-12-05
+    start_time: "17:20"
+    end_time: "17:50"
+  - title: "Encerramento & Sorteios"
+    type: custom
+    date: 2026-12-05
+    start_time: "17:50"
+    end_time: "18:00"
 
 # List all of your sponsors here along with what level of sponsorship they have.
 # Check data/sponsors/ to use sponsors already added by others.
