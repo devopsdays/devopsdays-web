@@ -1,5 +1,5 @@
 +++
-Title = "AWS SBG Cimatec"
+Title = "AWS SBG SENAI CIMATEC"
 Twitter = ""
 linkedin = ""
 image = ""
@@ -8,4 +8,4 @@ linktitle = "aws-sbg-cimatec"
 
 +++
 
-Mais informações em breve.
+A Comunidade AWS Student Builder Group CIMATEC é uma comunidade estudantil do CIMATEC voltada ao aprendizado de cloud computing e AWS.
