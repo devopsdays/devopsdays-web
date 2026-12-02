@@ -7,4 +7,4 @@ Type = "talk"
 Speakers = ["priscila-araujo"]
 +++
 
-Mais informações em breve.
+Mostra como o FinOps conecta a Engenharia de IA e o DevOps e por que essa área aumenta o valor de qualquer aplicação. Fala a partir de experiência real com IA no dia a dia.
