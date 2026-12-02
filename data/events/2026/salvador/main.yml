@@ -229,6 +229,8 @@ program:
 sponsors:
   - id: solutis
     level: gold
+  - id: datastream-brasil
+    level: gold
   - id: ucsal
     level: institutional
  #  url: http://mysponsor.com/?campaign=me # Use this if you need to over-ride a sponsor URL.
