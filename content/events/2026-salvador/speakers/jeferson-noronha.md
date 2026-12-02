@@ -1,5 +1,5 @@
 +++
-Title = "Jeferson Noronha"
+Title = "Jeferson Fernando"
 Twitter = ""
 linkedin = ""
 image = ""
@@ -8,4 +8,4 @@ linktitle = "jeferson-noronha"
 
 +++
 
-Mais informações em breve.
+Fundador da LINUXtips, especialista e referência no ecossistema Cloud Native (Linux, Kubernetes, Docker, Terraform e Ansible).
