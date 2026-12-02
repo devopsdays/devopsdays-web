@@ -1,5 +1,5 @@
 +++
-Title = "AWS SBG Cimatec"
+Title = "AWS SBG SENAI CIMATEC"
 Twitter = ""
 linkedin = ""
 image = ""

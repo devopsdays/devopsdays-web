@@ -7,4 +7,4 @@ Type = "talk"
 Speakers = ["aws-sbg-cimatec"]
 +++
 
-Mais informações em breve.
+Introdução à AWS para iniciantes. Explica os conceitos fundamentais, como a empresa investe na comunidade e dá dicas para quem quer começar sem se sentir perdido.

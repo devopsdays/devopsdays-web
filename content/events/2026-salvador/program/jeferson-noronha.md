@@ -7,4 +7,4 @@ Type = "talk"
 Speakers = ["jeferson-noronha"]
 +++
 
-Mais informações em breve.
+Consumir conteúdo não garante preparo para um incidente real. A palestra defende que vivências, projetos e simulações são o que forma a experiência prática de quem constrói carreira em tecnologia.
