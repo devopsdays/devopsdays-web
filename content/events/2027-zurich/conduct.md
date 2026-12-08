@@ -28,6 +28,6 @@ We expect participants to follow these rules at conference and workshop venues a
 ### How to Report
 
 - At the event: talk to anyone wearing a staff T-shirt.
-- By email: write to [organizer@devopsdays.ch](mailto:organizer@devopsdays.ch) – during or after the event.
+- By email: write to [zurich@devopsdays.org](mailto:zurich@devopsdays.org) – during or after the event.
 
 _The devopsdays zurich 2027 Code of Conduct is based on [confcodeofconduct.com](https://confcodeofconduct.com)._ 

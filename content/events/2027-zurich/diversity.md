@@ -20,7 +20,7 @@ Description = "Diversity for devopsdays zurich 2027"
     </ul>
     <p>
       We might not have a solution in every case or right away – but you can be sure that we are passionate and eager to find one!
-      Write to us at <a href="mailto:organizer@devopsdays.ch">organizer@devopsdays.ch</a>.
+      Write to us at <a href="mailto:zurich@devopsdays.org">zurich@devopsdays.org</a>.
     </p>
     <p>
       You can find details about step-free access, the lift and the accessible toilet in the {{< event_link page="location/#accessibility" text="accessibility section of our location page" >}}.
@@ -55,6 +55,6 @@ Description = "Diversity for devopsdays zurich 2027"
       We are committed for the integration of diverse perspectives in tech and innovation. DevOpsDays Zurich is proud to collaborate with Be Like Grace, a network dedicated to fostering inclusion and diversity in Bern's tech scene. By empowering women and embracing varied backgrounds, languages, and cultures, we support Be Like Grace's commitment to enriching workplace discussions, enhancing decision-making, and creating more enjoyable work environments. This partnership reflects our shared belief that diversity not only brings more excitement and fun to our daily work but also drives the creation of superior products and services. <br> <a href="https://www.belikegrace.ch/"><img src="/events/2025-zurich/belikegrace.png" width="200"/></a>
     </p>
     <p>&nbsp;</p>
-    <a class="btn btn-primary btn-block"  style = "width: 260px; margin-top: 10px; margin-bottom: 10px; background-color: #96bfe6; border-color: #96bfe6;" href="mailto:organizer@devopsdays.ch">Contact us: organizer@devopsdays.ch</a>
+    <a class="btn btn-primary btn-block"  style = "width: 260px; margin-top: 10px; margin-bottom: 10px; background-color: #96bfe6; border-color: #96bfe6;" href="mailto:zurich@devopsdays.org">Contact us: zurich@devopsdays.org</a>
   </div>
 </div>

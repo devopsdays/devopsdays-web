@@ -21,7 +21,7 @@ The Alte Kaserne Winterthur is well accessible:
 - Sign language interpreters and assistants are welcome. Please let us know in advance.
 - Please note: the venue has no hearing loop.
 
-Need something else to join us? Write to [organizer@devopsdays.ch](mailto:organizer@devopsdays.ch).
+Need something else to join us? Write to [zurich@devopsdays.org](mailto:zurich@devopsdays.org).
 
 <br>
 
