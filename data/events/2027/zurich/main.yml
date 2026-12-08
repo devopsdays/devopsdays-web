@@ -132,7 +132,7 @@ team_members:
 - name: "Franziska Bühler"
   bio: "<p>Franziska loves to combine her favorite topics DevOps, IT security and open source software. And that's exactly what she can pursue as an security engineer at SBB! As a former speaker at the DevOpsDays Zurich, organizer of the ModSecurity CRS Meetup Bern and an enthusiastic OWASP member, Franziska also has the opportunity to share her passion with others. When she isn't disassembling highly optimized regexes or automating security, she enjoys spending time with her family.</p>"
   image: "franziska-buehler.jpeg"
-  employer: "SBB CFF FFS"
+  employer: "Netnea AG"
   github: "franbuehler"
   twitter: "@bufrasch"
   linkedin: "https://www.linkedin.com/in/franziska-buehler-bb037a163/"
