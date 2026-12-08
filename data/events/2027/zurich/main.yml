@@ -129,11 +129,10 @@ team_members:
   linkedin: "https://www.linkedin.com/in/moserjan/"
   image: "jan-moser.jpeg"
 - name: "Franziska Bühler"
-  bio: "<p>Franziska loves to combine her favorite topics DevOps, IT security and open source software. And that's exactly what she can pursue as an security engineer at SBB! As a former speaker at the DevOpsDays Zurich, organizer of the ModSecurity CRS Meetup Bern and an enthusiastic OWASP member, Franziska also has the opportunity to share her passion with others. When she isn't disassembling highly optimized regexes or automating security, she enjoys spending time with her family.</p>"
+  bio: "<p>I love DevOps, IT security and open source. I work as a Security Engineer at netnea, specializing in web application firewalls (WAFs) and web security. I'm a developer on the OWASP Core Rule Set (CRS), an OWASP lifetime member and a former speaker at DevOpsDays Zurich. When I'm not disassembling highly optimized regexes or automating security, I spend time with my family.</p>"
   image: "franziska-buehler.jpeg"
-  employer: "SBB CFF FFS"
+  employer: "Netnea AG"
   github: "franbuehler"
-  twitter: "@bufrasch"
   linkedin: "https://www.linkedin.com/in/franziska-buehler-bb037a163/"
 - name: "Zoltan Vitus"
   twitter: "vituszoli2"
@@ -148,6 +147,8 @@ organizer_email: "zurich@devopsdays.org" # Put your organizer email address here
 sponsors:
 - id: cloudscalech
   level: gold
+- id: zkb
+  level: silver
 - id: businessmap
   level: partner
 - id: hostpoint
@@ -165,6 +166,8 @@ sponsors:
 - id: guild42
   level: community
 - id: zuhlke
+  level: bronze
+- id: infiniroot
   level: bronze
 
 sponsors_accepted : "yes" # Whether you want "Become a XXX Sponsor!" link
