@@ -197,6 +197,10 @@ sponsors:
     level: gold
   - id: echo
     level: gold
+  - id: oracle
+    level: gold
+  - id: grafana
+    level: gold
 
   - id: dash0
     level: silver
