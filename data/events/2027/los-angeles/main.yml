@@ -112,6 +112,8 @@ sponsor_levels:
 sponsors:
   - id: kubeevents
     level: media
+  - id: dnsimple
+    level: gold
   - id: rapidfort
     level: gold
   - id: teleport
