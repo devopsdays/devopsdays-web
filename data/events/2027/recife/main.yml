@@ -1,0 +1,102 @@
+name: "2027-recife"
+year: "2027"
+city: "Recife"
+event_social_linkedin: "https://www.linkedin.com/company/devopsdaysrec/?viewAsMember=true"
+social_shares: ["email", "linkedin"]
+description: "O maior e melhor evento de cultura DevOps em linha reta do mundo!"
+ga_tracking_id: ""
+event_logo: "logo.png"
+masthead_background: "background.jpg"
+
+startdate: 2027-12-11
+enddate: 2027-12-11
+
+cfp_date_start:
+cfp_date_end:
+cfp_date_announce:
+cfp_open: "false"
+cfp_link: ""
+
+registration_date_start:
+registration_date_end:
+registration_closed: ""
+registration_link: ""
+
+coordinates: ""
+location: "A definir"
+location_address: ""
+
+nav_elements:
+  - name: "código de conduta"
+    url: /events/2027-recife/conduct
+  - name: "contato"
+    url: /events/2027-recife/contact
+  - name: "patrocínio"
+    url: /events/2027-recife/sponsor
+
+team_members:
+  - name: "Henrique Cordeiro"
+    employer: "Myndstream"
+    image: "henrique-cordeiro.jpg"
+    bio: ""
+    linkedin: "https://www.linkedin.com/in/henrique-cordeiro-pereira/"
+
+  - name: "Lucas Assad"
+    employer: "Claro Brasil"
+    image: "lucas-assad.jpg"
+    bio: ""
+    linkedin: "https://www.linkedin.com/in/lucas-assad/"
+
+  - name: "Shenia Andrade"
+    employer: "Luizalabs"
+    image: "shenia-andrade.png"
+    bio: ""
+    linkedin: "https://www.linkedin.com/in/shenia-tamires-andrade/"
+
+  - name: "Carlos Bezerra"
+    employer: "Gupy"
+    image: "carlos-bezerra.png"
+    bio: ""
+    linkedin: "https://www.linkedin.com/in/carlosdbezerra"
+
+  - name: "Anderson Souza"
+    employer: "Banco BV"
+    image: "anderson-souza.jpg"
+    bio: ""
+    linkedin: "https://www.linkedin.com/in/andersonfluz"
+
+  - name: "Bárbara Castro"
+    employer: "ACT DIGITAL"
+    image: "barbara-castro.jpg"
+    bio: ""
+    linkedin: "https://www.linkedin.com/in/barbara-castro"
+
+  - name: "Danilo Juvenal"
+    employer: "Lunio"
+    image: "danilo-juvenal.jpg"
+    bio: ""
+    linkedin: "https://www.linkedin.com/in/danilo-juvenal-930722167/"
+
+  - name: "Nathalia Accioly"
+    employer: "Valcann"
+    image: "nathalia-accioly.png"
+    bio: ""
+    linkedin: "https://www.linkedin.com/in/nathaliaacciolylins/"
+
+organizer_email: "recife@devopsdays.org"
+
+sponsors_accepted: "yes"
+
+sponsor_levels:
+  - id: platinum
+    label: Platina
+  - id: gold
+    label: Ouro
+  - id: silver
+    label: Prata
+  - id: community
+    label: Comunidade
+  - id: media
+    label: Mídia
+
+sponsors:
