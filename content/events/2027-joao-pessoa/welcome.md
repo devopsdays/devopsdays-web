@@ -72,28 +72,20 @@ Description = "DevOpsDays João Pessoa 2027 — data e local em breve"
 </style>
 
 <div class="jp-welcome">
-  <div class="showcase">
-    <div class="jp-logo">{{< event_logo >}}</div>
-    <p><a class="jp-button" href="/events/2027-joao-pessoa/sponsor/">SEJA UM PATROCINADOR</a></p>
-    <p><a class="jp-button" href="/events/2027-joao-pessoa/contact/">CONTATO</a></p>
-    <p><a class="jp-button" href="/events/2027-joao-pessoa/location/">LOCALIZAÇÃO</a></p>
-  </div>
-
-  <div class="sidebar">
-    <h2>O QUE SÃO OS DEVOPSDAYS?</h2>
-    <p align="justify">
-      Os DevOpsDays são uma série de conferências em todo o mundo, destinadas a profissionais de desenvolvimento (Dev) e operações (Ops), com foco na cultura e nas práticas DevOps.
-    </p>
-    <p align="justify">
-      Esses eventos, que começaram em Ghent, Bélgica, em 2009, promovem a troca de conhecimentos, experiências e as últimas tendências na área de DevOps, reunindo especialistas e entusiastas para discussões, workshops e atividades descontraídas. É uma mistura de aprendizado, networking e diversão: um lugar para novos insights, amizades e oportunidades.
-    </p>
-
-    <h2>DEVOPSDAYS JOÃO PESSOA - 2027</h2>
-    <p align="justify">
-      O DevOpsDays João Pessoa está de volta em 2027! A data e o local serão anunciados em breve. Acompanhe esta página para novidades e venha compartilhar conhecimento, experiências e fortalecer a comunidade de tecnologia da Paraíba.
-    </p>
-    <p align="justify">
-      Se você trabalha com desenvolvimento, operações, SRE, produto, plataforma ou segurança — ou quer conhecer melhor a cultura DevOps —, esperamos você.
-    </p>
-  </div>
+<div class="showcase">
+<div class="jp-logo">
+{{< event_logo >}}
+</div>
+<p><a class="jp-button" href="/events/2027-joao-pessoa/sponsor/">SEJA UM PATROCINADOR</a></p>
+<p><a class="jp-button" href="/events/2027-joao-pessoa/contact/">CONTATO</a></p>
+<p><a class="jp-button" href="/events/2027-joao-pessoa/location/">LOCALIZAÇÃO</a></p>
+</div>
+<div class="sidebar">
+<h2>O QUE SÃO OS DEVOPSDAYS?</h2>
+<p align="justify">Os DevOpsDays são uma série de conferências em todo o mundo, destinadas a profissionais de desenvolvimento (Dev) e operações (Ops), com foco na cultura e nas práticas DevOps.</p>
+<p align="justify">Esses eventos, que começaram em Ghent, Bélgica, em 2009, promovem a troca de conhecimentos, experiências e as últimas tendências na área de DevOps, reunindo especialistas e entusiastas para discussões, workshops e atividades descontraídas. É uma mistura de aprendizado, networking e diversão: um lugar para novos insights, amizades e oportunidades.</p>
+<h2>DEVOPSDAYS JOÃO PESSOA - 2027</h2>
+<p align="justify">O DevOpsDays João Pessoa está de volta em 2027! A data e o local serão anunciados em breve. Acompanhe esta página para novidades e venha compartilhar conhecimento, experiências e fortalecer a comunidade de tecnologia da Paraíba.</p>
+<p align="justify">Se você trabalha com desenvolvimento, operações, SRE, produto, plataforma ou segurança — ou quer conhecer melhor a cultura DevOps —, esperamos você.</p>
+</div>
 </div>
