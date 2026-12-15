@@ -1,0 +1,70 @@
+name: "2027-joao-pessoa"
+year: "2027"
+city: "João Pessoa"
+event_twitter: "dodjoaopessoa"
+description: "Devopsdays está chegando a João Pessoa!"
+ga_tracking_id: ""
+event_logo: "logo.png"
+
+startdate:
+enddate:
+
+cfp_date_start:
+cfp_date_end:
+cfp_date_announce:
+cfp_link: ""
+
+registration_date_start:
+registration_date_end:
+registration_closed: ""
+registration_link: ""
+
+location: "João Pessoa"
+location_address: ""
+
+event_social_linkedin: ""
+event_social_slack: ""
+event_social_listserv: ""
+event_social_twitter: "dodjoaopessoa"
+event_social_mastodon: ""
+event_social_bsky: ""
+event_social_youtube: ""
+
+social_shares:
+
+nav_elements:
+  - name: sponsor
+  - name: contact
+  - name: conduct-pt-br
+
+team_members:
+  - name: "Carlos Bezerra"
+    employer: "Gupy"
+  - name: "Tamires Andrade"
+    employer: "Luizalabs"
+  - name: "Thiago Alexandria"
+    employer: "Livelo"
+  - name: "Pabllo"
+    employer: "Zup"
+  - name: "Thallysson"
+    employer: "Loomi"
+  - name: "Thiago Gusmão"
+    employer: "Compass.uol"
+
+organizer_email: "joao-pessoa@devopsdays.org"
+
+sponsors: []
+sponsors_accepted: "yes"
+
+sponsor_levels:
+  - id: platinum
+    label: Platina
+    max: 5
+  - id: gold
+    label: Ouro
+    max: 5
+  - id: silver
+    label: Prata
+    max: 5
+  - id: community
+    label: Comunidade
