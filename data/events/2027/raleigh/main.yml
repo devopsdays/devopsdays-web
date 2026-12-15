@@ -15,8 +15,8 @@ enddate:  2027-04-28T17:00:00-04:00  # The end date of your event. Leave blank i
 
 # Leave CFP dates blank if you don't know yet, or set all three at once.
 cfp_date_start: 2026-09-01T00:00:00-04:00 # start accepting talk proposals.
-cfp_date_end:   2027-01-01T00:00:00-04:00 # close your call for proposals.
-cfp_date_announce: 2026-09-01T00:00:00-04:00 # inform proposers of status
+cfp_date_end:   2026-12-22T23:59:59-05:00 # close your call for proposals.
+cfp_date_announce: 2027-01-15T00:00:00-05:00 # inform proposers of status
 # Intentionally left unset so the Propose nav item and the "Propose" button both land on
 # /events/2027-raleigh/propose/, where the talk selection criteria are shown above the
 # embedded Google Form. Setting cfp_link would send people straight to the form instead.
