@@ -62,8 +62,8 @@ nav_elements: # List of pages you want to show up in the navigation of your page
     url: https://tickets.devopsdays.org/devopsdays-vitoria/vix-2027/
   # - name: Programação
   #   url: /events/2027-vitoria/program
-  # - name: Palestrantes
-  #   url: /events/2027-vitoria/speakers
+  - name: Palestrantes
+    url: /events/2027-vitoria/speakers
   - name: Patrocinadores
     url: /events/2027-vitoria/sponsor
   - name: Contato
