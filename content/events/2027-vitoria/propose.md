@@ -50,10 +50,9 @@ Description = "Chamada de palestras do devopsdays Vitoria 2027"
 
 <div class="vix-cfp">
 <div class="vix-cfp-card">
-<h2>SUBMISSÕES ABERTAS</h2>
-<p>A chamada de palestras do <strong>DevOpsDays Vitoria 2027</strong> está aberta! Envie a sua proposta até <strong>9 de dezembro de 2026, às 23h59</strong> (horário de Brasília).</p>
-<p>Como as vagas na grade são limitadas, o envio não garante a aprovação da proposta.</p>
-<a class="vix-cfp-btn" href="https://talks.devopsdays.org/devopsdays-vitoria-2027/" target="_blank">ENVIAR PROPOSTA</a>
+<h2>SUBMISSÕES ENCERRADAS</h2>
+<p>A chamada de palestras do <strong>DevOpsDays Vitoria 2027</strong> foi encerrada em <strong>9 de dezembro de 2026</strong>. Obrigado a todas as pessoas que enviaram propostas!</p>
+<a class="vix-cfp-btn" href="/events/2027-vitoria/speakers/">VER PALESTRANTES</a>
 </div>
 
 <h3>Formas de participar da programação</h3>
