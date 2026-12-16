@@ -130,10 +130,10 @@ Para conhecer todos os detalhes das cotas e do evento, acesse o nosso media kit 
     </tr>
     <tr>
       <td><b>Inscrições para o evento</b></td>
-      <td>02</td>
+      <td></td>
+      <td>01</td>
+      <td class="vix-gold">02</td>
       <td>04</td>
-      <td class="vix-gold">08</td>
-      <td>10</td>
     </tr>
     <tr class="vix-price">
       <td><b>Contribuição</b></td>
