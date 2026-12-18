@@ -7,16 +7,13 @@ Description = "devopsdays Houston 2027"
 
 <div class="row">
 	<div class="col-md-8">
-  <div>
-  <p>DevOpsDays Houston will be returning in early 2027. Stay tuned!</p>
-  </div>
 
 <div class = "row">
   <div class = "col-md-2">
     <strong>Dates</strong>
   </div>
   <div class = "col-md-8">
-    TBD (Early 2027) <!-- {{< event_start >}} - {{< event_end >}} -->
+    {{< event_start >}} - {{< event_end >}}
   </div>
 </div>
 
@@ -25,7 +22,7 @@ Description = "devopsdays Houston 2027"
     <strong>Location</strong>
   </div>
   <div class = "col-md-8">
-    TBD <!-- {{< event_location >}} -->
+    {{< event_location >}}
   </div>
 </div>
 
@@ -38,14 +35,14 @@ Description = "devopsdays Houston 2027"
   </div>
 </div> -->
 
-<!-- <div class = "row">
+<div class = "row">
   <div class = "col-md-2">
     <strong>Propose</strong>
   </div>
   <div class = "col-md-8">
     {{< event_link page="propose" text="Propose a talk!" >}}
   </div>
-</div> -->
+</div>
 
 <!-- <div class = "row">
   <div class = "col-md-2">
