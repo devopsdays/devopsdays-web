@@ -114,7 +114,7 @@ Description = "devopsdays Vitoria 2027"
 <div class="showcase">
 {{< event_logo >}}
 <a class="vix-btn" href="https://tickets.devopsdays.org/devopsdays-vitoria/vix-2027/" target="_blank">INGRESSO</a>
-<a class="vix-btn" href="https://talks.devopsdays.org/devopsdays-vitoria-2027/" target="_blank">CHAMADAS (CFP)</a>
+<a class="vix-btn" href="/events/2027-vitoria/speakers/">PALESTRANTES</a>
 <a class="vix-btn" href="/events/2027-vitoria/location/">LOCALIZAÇÃO</a>
 <a class="vix-btn" href="/events/2027-vitoria/sponsor/">SEJA UM SPONSOR</a>
 <a class="vix-btn" href="/events/2027-vitoria/contact/">CONTATO</a>
@@ -133,7 +133,7 @@ O primeiro aconteceu em Ghent, na Bélgica, em 2009. Desde então, cada edição
 <br>
 <h2>DEVOPSDAYS <span class="vix-accent">VITORIA - 2027</span></h2>
 <p>
-Depois das edições de 2020 e 2022, o DevOpsDays está de volta à capital capixaba! A terceira edição acontece no dia <strong>23 de janeiro de 2027</strong>, no <strong>Vitória Grand Hall</strong>, e queremos reunir a comunidade do Espírito Santo e de todo o Brasil para um dia de troca de conhecimento e boas conversas.
+Depois das edições de 2020 e 2022, o DevOpsDays está de volta à capital capixaba! A terceira edição acontece no dia <strong>23 de janeiro de 2027</strong>, no <strong>Makers Move</strong>, e queremos reunir a comunidade do Espírito Santo e de todo o Brasil para um dia de troca de conhecimento e boas conversas.
 </p>
 <p>
 Se você é pessoa desenvolvedora, sysadmin, SRE, QA, gestora de produto ou projetos, estudante, trabalha em qualquer área de tecnologia ou é simplesmente curiosa, está super convidada! Venha aprender com a comunidade, compartilhar suas experiências e ajudar a tornar a cultura DevOps cada vez mais presente por aqui.

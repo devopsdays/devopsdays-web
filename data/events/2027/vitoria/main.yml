@@ -29,11 +29,11 @@ registration_link: "https://tickets.devopsdays.org/devopsdays-vitoria/vix-2027/"
 
 # Location
 #
-coordinates: "-20.292398840667026,-40.299710299999994" # Still read by the event_map shortcode.
+coordinates: "-20.3109075,-40.3056913" # Still read by the event_map shortcode.
 
-location: "Vitória Grand Hall" # Defaults to city, but you can make it the venue name.
+location: "Makers Move" # Defaults to city, but you can make it the venue name.
 #
-location_address: "R. Dr. João Carlos de Souza, 55 - Santa Luíza, Vitória - ES, 29045-410" #Optional - use the street address of your venue. This will show up on the welcome page if set. Also used by the event_map shortcode!
+location_address: "R. Dr. Bolívar de Abreu, 3144 - Bento Ferreira, Vitória - ES, 29050-685" #Optional - use the street address of your venue. This will show up on the welcome page if set. Also used by the event_map shortcode!
 
 # Optional - Social badges
 # These can be used in the body of any page via matching shortcodes. See sample:  https://devopsdays.org/events/2025-denver/welcome/
@@ -54,16 +54,14 @@ event_social_youtube: "" # Change this to the youtube channel handle for your ev
 social_shares: # ["email", "twitter", "facebook", "linkedin"]
 
 nav_elements: # List of pages you want to show up in the navigation of your page.
-  - name: Chamadas (CFP)
-    url: /events/2027-vitoria/propose
+  - name: Palestrantes
+    url: /events/2027-vitoria/speakers
   - name: Local
     url: /events/2027-vitoria/location
   - name: Inscrições
     url: https://tickets.devopsdays.org/devopsdays-vitoria/vix-2027/
   # - name: Programação
   #   url: /events/2027-vitoria/program
-  # - name: Palestrantes
-  #   url: /events/2027-vitoria/speakers
   - name: Patrocinadores
     url: /events/2027-vitoria/sponsor
   - name: Contato
@@ -108,12 +106,17 @@ team_members: # Name is the only required field for team members.
     github: "giovanibalarini"
     linkedin: "https://www.linkedin.com/in/giovani-balarini-a4a25a86/"
     image: "giovanibalarini.jpg"
+  - name: "Débora Ferreira"
+    linkedin: "https://www.linkedin.com/in/d%C3%A9bora-ferreira-745057111/"
+    image: "debora-ferreira.jpg"
 
 organizer_email: "vitoria@devopsdays.org" # Put your organizer email address here
 
 # List all of your sponsors here along with what level of sponsorship they have.
 # Check data/sponsors/ to use sponsors already added by others.
-sponsors: []
+sponsors:
+  - id: google
+    level: bronze
 #   - id: samplesponsorname
 #     level: gold
 #     url: http://mysponsor.com/?campaign=me # Use this if you need to over-ride a sponsor URL.
