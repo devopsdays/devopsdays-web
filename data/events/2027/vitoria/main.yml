@@ -29,11 +29,11 @@ registration_link: "https://tickets.devopsdays.org/devopsdays-vitoria/vix-2027/"
 
 # Location
 #
-coordinates: "-20.292398840667026,-40.299710299999994" # Still read by the event_map shortcode.
+coordinates: "-20.3109075,-40.3056913" # Still read by the event_map shortcode.
 
-location: "Vitória Grand Hall" # Defaults to city, but you can make it the venue name.
+location: "Makers Move" # Defaults to city, but you can make it the venue name.
 #
-location_address: "R. Dr. João Carlos de Souza, 55 - Santa Luíza, Vitória - ES, 29045-410" #Optional - use the street address of your venue. This will show up on the welcome page if set. Also used by the event_map shortcode!
+location_address: "R. Dr. Bolívar de Abreu, 3144 - Bento Ferreira, Vitória - ES, 29050-685" #Optional - use the street address of your venue. This will show up on the welcome page if set. Also used by the event_map shortcode!
 
 # Optional - Social badges
 # These can be used in the body of any page via matching shortcodes. See sample:  https://devopsdays.org/events/2025-denver/welcome/

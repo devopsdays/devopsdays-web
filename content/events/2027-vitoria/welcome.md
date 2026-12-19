@@ -133,7 +133,7 @@ O primeiro aconteceu em Ghent, na Bélgica, em 2009. Desde então, cada edição
 <br>
 <h2>DEVOPSDAYS <span class="vix-accent">VITORIA - 2027</span></h2>
 <p>
-Depois das edições de 2020 e 2022, o DevOpsDays está de volta à capital capixaba! A terceira edição acontece no dia <strong>23 de janeiro de 2027</strong>, no <strong>Vitória Grand Hall</strong>, e queremos reunir a comunidade do Espírito Santo e de todo o Brasil para um dia de troca de conhecimento e boas conversas.
+Depois das edições de 2020 e 2022, o DevOpsDays está de volta à capital capixaba! A terceira edição acontece no dia <strong>23 de janeiro de 2027</strong>, no <strong>Makers Move</strong>, e queremos reunir a comunidade do Espírito Santo e de todo o Brasil para um dia de troca de conhecimento e boas conversas.
 </p>
 <p>
 Se você é pessoa desenvolvedora, sysadmin, SRE, QA, gestora de produto ou projetos, estudante, trabalha em qualquer área de tecnologia ou é simplesmente curiosa, está super convidada! Venha aprender com a comunidade, compartilhar suas experiências e ajudar a tornar a cultura DevOps cada vez mais presente por aqui.
