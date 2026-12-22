@@ -11,7 +11,7 @@ With the ticket you get:
 <ul>
   <li>access to the two day conference</li>
   <li>catering for the two days</li>
-  <li>access to evening event</li>
+  <li>access to our huge 10-year birthday party</li>
   <li>the t-shirt</li>
 </ul>
 </p>
