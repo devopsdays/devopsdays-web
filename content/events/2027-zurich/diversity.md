@@ -27,7 +27,7 @@ Description = "Diversity for devopsdays zurich 2027"
     </p>
     <h3>What We Do Every Year</h3>
     <ul>
-      <li>Affordable tickets: CHF 250 for two days, including lunch and the evening event (Our huge 10-year birthday party)</li>
+      <li>Affordable tickets: CHF 250 for two days, including lunch and our huge 10-year birthday party</li>
       <li>Free tickets for our community partners Powercoders, GirlsCodeToo and Be Like Grace</li>
       <li>Mentoring for first-time speakers – and we consciously look at diversity when selecting talks</li>
       <li>Gender-neutral toilets</li>
