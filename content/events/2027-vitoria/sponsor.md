@@ -66,7 +66,7 @@ Para conhecer todos os detalhes das cotas e do evento, acesse o nosso media kit 
       <td><i class="fa fa-check"></i></td>
     </tr>
     <tr>
-      <td><b>Logo nos cordões de crachá</b></td>
+      <td><b>Logo nos crachás</b></td>
       <td></td>
       <td></td>
       <td class="vix-gold"><i class="fa fa-check"></i></td>
