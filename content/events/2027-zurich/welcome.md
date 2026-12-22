@@ -83,7 +83,7 @@ Description = "DevOpsDays Zurich 2027"
     <strong>Party</strong>
   </div>
   <div class="col-md-10">
-    Our huge 10-year birthday party
+    Join us for our huge 10-year birthday party
   </div>
 </div>
 
