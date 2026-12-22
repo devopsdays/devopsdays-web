@@ -73,7 +73,7 @@ Para conhecer todos os detalhes das cotas e do evento, acesse o nosso media kit 
       <td><i class="fa fa-check"></i></td>
     </tr>
     <tr>
-      <td><b>Balcão promocional</b></td>
+      <td><b>Balcão promocional*</b></td>
       <td></td>
       <td></td>
       <td class="vix-gold"><i class="fa fa-check"></i></td>
