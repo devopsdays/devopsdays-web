@@ -3,7 +3,10 @@ Title = "Propose"
 Type = "event"
 Description = "Propose a talk for devopsdays raleigh 2027"
 +++
-  {{< cfp_dates >}}
+<strong>The call for proposals closed on Tuesday, December 22, 2026.</strong><br>
+Speakers will be selected on or before Friday, January 15, 2027.
+
+Questions? Email us at {{< email_organizers >}}.
 
 <hr>
 
@@ -24,11 +27,3 @@ Choosing talks is part art, part science; here are some factors we consider when
 - _original content_: We will consider talks that have already been presented elsewhere, but we prefer talks that the local area isn't likely to have already seen.
 - _no third-party submissions_: This is a small community-driven event, and speakers need to be directly engaged with the organizers and attendees. If a PR firm or your marketing department is proposing the talk, you've already shown that as a speaker you're distant from the process.
 - _no vendor pitches_: As much as we value vendors and sponsors, we are not going to accept a talk that appears to be a pitch for your product.
-
-<hr>
-
-<strong>How to submit a proposal:</strong>
-
-Please use the following <a href="https://docs.google.com/forms/d/e/1FAIpQLScIp11K8yslBg8ynaDTnNyQ9gLQV0EiinkZfujsfJACO67Qgw/viewform"> Form </a> to propose a talk. If you have trouble with the form, email us at [{{< email_organizers >}}].
-
-{{< google_form "https://docs.google.com/forms/d/e/1FAIpQLScIp11K8yslBg8ynaDTnNyQ9gLQV0EiinkZfujsfJACO67Qgw/viewform" >}}
