@@ -66,14 +66,14 @@ Para conhecer todos os detalhes das cotas e do evento, acesse o nosso media kit 
       <td><i class="fa fa-check"></i></td>
     </tr>
     <tr>
-      <td><b>Logo nos cordões de crachá</b></td>
+      <td><b>Logo nos crachás</b></td>
       <td></td>
       <td></td>
       <td class="vix-gold"><i class="fa fa-check"></i></td>
       <td><i class="fa fa-check"></i></td>
     </tr>
     <tr>
-      <td><b>Balcão promocional</b></td>
+      <td><b>Balcão promocional*</b></td>
       <td></td>
       <td></td>
       <td class="vix-gold"><i class="fa fa-check"></i></td>
@@ -146,3 +146,11 @@ Para conhecer todos os detalhes das cotas e do evento, acesse o nosso media kit 
 </div>
 
 <p><em>* Itens condicionados à disponibilidade do evento; confecção e responsabilidade do patrocinador.</em></p>
+
+<h3><b>COTA COMUNIDADE</b></h3>
+<p>
+Quer apoiar o evento de outra forma? A cota <strong>Comunidade</strong> é para apoiadores que contribuem com serviços, descontos ou benefícios para o público, ou com valores abaixo da cota Bronze. Em troca, o apoiador tem o logo no site do evento e divulgação nas nossas redes sociais.
+</p>
+<p>
+Tem uma ideia de apoio? Fale com a gente: {{< email_organizers >}}
+</p>
