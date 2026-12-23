@@ -4,14 +4,14 @@ Type = "event"
 Description = "Registration for DevOpsDays Zurich 2027"
 +++
 
-<h3>Rregistration for DevOpsDays Zurich 2027 will start on TBD.</h3> 
+<h3>Registration for DevOpsDays Zurich 2027 opens on January 1, 2027.</h3> 
 
 <p>
 With the ticket you get: 
 <ul>
   <li>access to the two day conference</li>
   <li>catering for the two days</li>
-  <li>access to evening event</li>
+  <li>Evening Event Access - Join us for our huge 10-year birthday party</li>
   <li>the t-shirt</li>
 </ul>
 </p>

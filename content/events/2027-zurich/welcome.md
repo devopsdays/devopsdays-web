@@ -78,6 +78,15 @@ Description = "DevOpsDays Zurich 2027"
   </div>
 </div>
 
+<div class="row">
+  <div class="col-md-2">
+    <strong>Party</strong>
+  </div>
+  <div class="col-md-10">
+    Join us for our huge 10-year birthday party
+  </div>
+</div>
+
 <!--
 <div class = "row">
   <div class = "col-md-2">
@@ -88,17 +97,17 @@ Description = "DevOpsDays Zurich 2027"
   </div>
 </div>
 
+-->
 
 <div class="row">
   <div class="col-md-2">
     <strong>Register</strong>
   </div>
   <div class="col-md-10">
-    {{< event_link page="registration" text="Register to attend the conference!" >}}
+    {{< event_link page="registration" text="Register to attend the conference!" >}} Ticket sales open on January 1, 2027.
   </div>
 </div> 
 
--->
 <div class = "row">
   <div class = "col-md-2">
     <strong>Propose</strong>
