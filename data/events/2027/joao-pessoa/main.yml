@@ -1,0 +1,80 @@
+name: "2027-joao-pessoa"
+year: "2027"
+city: "João Pessoa"
+event_twitter: "dodjoaopessoa"
+description: "Devopsdays está chegando a João Pessoa!"
+ga_tracking_id: ""
+event_logo: "logo.png"
+masthead_background: "background.jpg"
+
+startdate:
+enddate:
+
+cfp_date_start:
+cfp_date_end:
+cfp_date_announce:
+cfp_link: ""
+
+registration_date_start:
+registration_date_end:
+registration_closed: ""
+registration_link: ""
+
+location: "João Pessoa"
+location_address: ""
+
+event_social_linkedin: ""
+event_social_slack: ""
+event_social_listserv: ""
+event_social_twitter: "dodjoaopessoa"
+event_social_mastodon: ""
+event_social_bsky: ""
+event_social_youtube: ""
+
+social_shares:
+
+nav_elements:
+  - name: Patrocínio
+    url: /events/2027-joao-pessoa/sponsor
+  - name: Contato
+    url: /events/2027-joao-pessoa/contact
+  - name: Conduta
+    url: /events/2027-joao-pessoa/conduct-pt-br
+
+team_members:
+  - name: "Carlos Bezerra"
+    employer: "Gupy"
+    image: "carlos-bezerra.png"
+  - name: "Shenia Tamires Andrade"
+    employer: "Luizalabs"
+    image: "shenia-andrade.png"
+  - name: "Thiago Alexandria"
+    employer: "Livelo"
+    image: "thiago.jpeg"
+  - name: "Pabllo Paulo"
+    employer: "Zup"
+    image: "pabllo.jpeg"
+  - name: "Thallysson Yakko"
+    employer: "Loomi"
+    image: "thallysson.jpeg"
+  - name: "Thiago Gusmão"
+    employer: "Compass.uol"
+    image: "thiago-gusmao.jpeg"
+
+organizer_email: "joao-pessoa@devopsdays.org"
+
+sponsors: []
+sponsors_accepted: "yes"
+
+sponsor_levels:
+  - id: platinum
+    label: Platina
+    max: 5
+  - id: gold
+    label: Ouro
+    max: 5
+  - id: silver
+    label: Prata
+    max: 5
+  - id: community
+    label: Comunidade
