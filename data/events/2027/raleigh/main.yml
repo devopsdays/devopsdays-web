@@ -48,7 +48,7 @@ event_social_youtube: "devopsdaysraleigh7250" # Change this to the youtube chann
 # event_twitter: "devopsdaysrdu" # This will create a traditional "Follow" twitter button. Change this to the twitter handle for your event such as devopsdayschi or devopsdaysmsp.
 
 nav_elements: # List of pages you want to show up in the navigation of your page.
-  - name: propose
+ # - name: propose
   - name: location
   - name: registration
  # - name: program
