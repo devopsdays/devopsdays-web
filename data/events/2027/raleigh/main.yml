@@ -92,7 +92,7 @@ team_members: # Name is the only required field for team members.
     github: "JRN00"
     image: "jeremy-neff.jpg"
     linkedin: "https://www.linkedin.com/in/jeremy-r-neff/"
-  - name: Felipe Fernandez
+  - name: "Felipe Fernandez"
     linkedin: "https://www.linkedin.com/in/felipe-fernandes-21901b5a/"
     image: "felipe-fernandez.jpg"
   - name: Andrew McKinnon
@@ -102,9 +102,12 @@ team_members: # Name is the only required field for team members.
   - name: "Shawn Taylor"
     linkedin: "https://www.linkedin.com/in/taylorshawn/"
     image: "shawn-taylor.jpg"
-  - name: Ketankumar Jani
+  - name: "Ketankumar Jani"
     image: "ketan-jani.jpg"
     linkedin: "https://www.linkedin.com/in/kpjani/"
+  - name: "Karl Katzke"
+    image: karl-katzke.jpg
+    linkedin: "https://www.linkedin.com/in/karlkatzke/"
   - name: "Craig Cook (Emeritus)"
     image: "craig-cook.jpg"
 
