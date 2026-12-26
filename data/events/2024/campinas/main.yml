@@ -133,7 +133,7 @@ team_members: # Name is the only required field for team members.
   - name: "Erik Henrique"
     role: "AI Engineer"
     twitter: "eriknagringa"
-    bio: "Engenheiro de software, vem do desenvolvimento web e hoje trabalha com aplicações de IA e LLMs. Formado em Sistemas de Informação pela UNISAL e cursando MBA em Engenharia de IA no Instituto Infnet. No DevOpsDays Campinas, cuidou da chamada e da seleção das palestras. Nas horas vagas, toca guitarra."
+    bio: "Engenheiro de software, vem do desenvolvimento web e hoje trabalha com aplicações de IA e LLMs. Formado em Sistemas de Informação pela UNISAL e cursando MBA em Engenharia de IA no Instituto Infnet. É um dos organizadores do DevOpsDays Campinas e, fora do trabalho, guitarrista."
     image: "erik.jpg"
     github: "https://github.com/erikunha"
     linkedin: "https://www.linkedin.com/in/erikunha/"
