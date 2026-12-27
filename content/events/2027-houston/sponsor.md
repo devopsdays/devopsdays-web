@@ -82,16 +82,22 @@ Platinum $9,000, Gold $5,000, Silver $2,500.
 <tr>
 	<th style="text-align:left">Pay Now</th>
 	<th valign="top"><center>
-	<a href="mailto:houston@devopsdays.org"><span class="btn btn-warning btn-sm">Email Us</span></a>
+	<a href="mailto:houston@devopsdays.org"><span class="btn btn-warning rounded-pill">Email Us</span></a>
 	</center></th>
 	<th valign="top"><center>
-	<span class="btn btn-warning btn-sm">Coming Soon</span>
+	<!-- Silver -->
+	<a href="https://www.paypal.com/ncp/payment/NV3JS6L2VLATG" target="_blank"><img src="https://www.paypalobjects.com/en_US/i/btn/btn_paynowCC_LG.gif" border="0" alt="Pay Now with PayPal"></a>
+	<!--<span class="btn btn-warning btn-sm">Coming Soon</span>-->
 	</center></th>
 	<th valign="top"><center>
-	<span class="btn btn-warning btn-sm">Coming Soon</span>
+	<!-- Gold -->
+	<a href="https://www.paypal.com/ncp/payment/4FDJM3UPBAT3A" target="_blank"><img src="https://www.paypalobjects.com/en_US/i/btn/btn_paynowCC_LG.gif" border="0" alt="Pay Now with PayPal"></a>
+	<!--<span class="btn btn-warning btn-sm">Coming Soon</span>-->
 	</center></th>
 	<th valign="top"><center>
-	<span class="btn btn-warning btn-sm">Coming Soon</span>
+	<!-- Platinum -->
+	<a href="https://www.paypal.com/ncp/payment/FPNF9VDTP67BC" target="_blank"><img src="https://www.paypalobjects.com/en_US/i/btn/btn_paynowCC_LG.gif" border="0" alt="Pay Now with PayPal"></a>
+	<!--<span class="btn btn-warning btn-sm">Coming Soon</span>-->
 	</center></th>
 </tr>
 <tr>
@@ -183,6 +189,12 @@ Regular pricing applies after that date. <br/>
 be less than 3 years old and headquartered in the greater Houston area.
 Please reach out to the organizers at [{{< email_organizers >}}] if interested in this sponsorship tier.
 <br/>
+<br/>
+
+<h3>A-la-carte Options</h3>
+A-la-carte sponsorship options are available upon request.
+If you are interested, please email the organizers at [{{< email_organizers >}}].
+</div>
 
 <hr/>
 
